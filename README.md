@@ -13,6 +13,7 @@ https://www.youtube.com/watch?v=HuCY0ChsqAM&ab_channel=ASUSSupport
 
 # Essential Software
 https://www.disk-drill.com/ \
+https://www.cgsecurity.org/wiki/photoRec \
 https://www.nirsoft.net/ \
 https://www.7-zip.org/ \
 https://www.zbshareware.com/ \
