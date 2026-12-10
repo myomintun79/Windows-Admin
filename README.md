@@ -12,6 +12,7 @@ https://www.youtube.com/watch?v=cTcHtXXV5vg&ab_channel=360TechExplorer \
 https://www.youtube.com/watch?v=HuCY0ChsqAM&ab_channel=ASUSSupport
 
 # Essential Software
+https://www.disk-drill.com/ \
 https://www.nirsoft.net/ \
 https://www.7-zip.org/ \
 https://www.zbshareware.com/ \
